@@ -1,5 +1,5 @@
 # Descrizione delle classi principali
-## Classi relative al comportamento delle entità nel gioco:
+## Classi relative al comportamento delle entità nel gioco
 * **GameObject**: Classe astratta base per ogni elemento presente nel gioco. Ogni elemento deve avere un nome e una posizione.
 * **Entity**: È la classe astratta base di tutte le entità che sono presenti nel gioco. Contiene le statistiche di salute e velocità.
 * **EntityStats**: Mantiene i dati principali di ogni entità: salute massima, salute corrente e velocità.
