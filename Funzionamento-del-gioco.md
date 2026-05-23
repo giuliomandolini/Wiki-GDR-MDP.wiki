@@ -1,5 +1,5 @@
 ## Movimento delle entità
-* Il giocatore ha completa libertà di movimento: non esistono ostacoli o barriere che lo impediscano.
+* Il giocatore ha completa libertà di movimento: non esistono ostacoli o barriere che lo impediscano. Il mondo è orientato rispetto al personaggio: questo si trova sempre al centro dello schermo e la visuale lo segue, spostando il mondo intorno a lui. 
 * I nemici si muovono verso il giocatore fino a quando non sono capaci di attaccarlo; Dopodiché, se possono, attaccano il giocatore finché la distanza lo permette, altrimenti riprendono a muoversi verso il giocatore.
 
 ## Personaggio
