@@ -1,4 +1,3 @@
-Il progetto tratta di un GDR nel quale il giocatore controlla un personaggio, il cui scopo è di sopravvivere alle sempre maggiori ondate di nemici attraverso le armi che gli sono messe a disposizione.
 ## Indice
 [[Funzionamento del gioco]]
 
