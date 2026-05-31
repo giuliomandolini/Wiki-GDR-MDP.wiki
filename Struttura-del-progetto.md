@@ -1,1 +1,0 @@
-# Struttura del progetto
