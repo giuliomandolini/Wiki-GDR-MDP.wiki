@@ -1,0 +1,12 @@
+Di seguito l'elenco delle funzionalità implementate:
+- Movimento e attacco del giocatore con input da tastiera e da mouse, con "camera follow" sul personaggio
+- Movimento e attacco dei nemici, con semplice IA
+- Possibilità di istanziare ulteriori oggetti che siano entità o semplici oggetti, con i quali è possibile interagire 
+- Proiettili generati da giocatore e nemici, con direzione e velocità costante, con range e lifespan massimo 
+- Scalabile sistema di posizioni logiche associate a ciascun oggetto nella scena
+- Generazione di bauli dai nemici eliminati con possibili ricompense casuali
+- Sistema di collisioni tra tutti gli oggetti nella scena
+- Sistema di combattimento centralizzato
+- Garanzia di persistenza dei progressi svolti nelle precedenti partite
+- Scene multipli con UI interattiva
+- Forte scalabilità del progetto data da classi di utilità, struttura flessibile e elevata astrazione 
