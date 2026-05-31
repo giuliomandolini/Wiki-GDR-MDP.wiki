@@ -17,7 +17,7 @@
 * **EnemySpawnSystem**: Gestisce la generazione dei nemici e il loro spostamento: nel caso in cui il giocatore si allontani troppo da un nemico, lo fa ricomparire più vicino
 * **GameManager**: Classe che contiene le istruzioni per il funzionamento generale del gioco. update viene chiamato direttamente da GameController e lo propaga a tutta la logica rimanente che necessita di essere aggiornata. (GameController si occupa solo di views e timer)
 * **InputManager**: Questa classe è responsabile della gestione degli input provenienti dal giocatore, come ad esempio gli input da tastiera.
-* **JDeserializer**: Si occupa della deserializzazione dei dati dai file json Weapons e Enemy
+* **JsonManager**: Si occupa della deserializzazione dei dati dai file json Weapons e Enemy
 * varie classi di utilità.
 
 ## Classi relative alla gestione delle view
