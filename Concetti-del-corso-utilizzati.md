@@ -24,7 +24,7 @@ Modello architetturale rispettato su tutto il progetto, il giocatore interagisce
 # Esempi di principi SOLID e Clean Code rispettati
 * Single Respnsability Principle: rispettato in tutto il progetto, per esempio in CollisionSystem, che opera sulle collisioni e mette i risultati a disposizione delle altre classi, o GameData, che mantiene i dati e i metodi getter per accedervi, o ancora InputSystem che è l'unica classe che interagisce con gli input dell'utente
 
-* Open-Closed Principle: aggiunte di nuovi comportamenti o elementi al progetto sono molto semplici, come esplorato più approfonditamente nella sezione [[Sviluppi futuri]]
+* Open-Closed Principle: aggiunte di nuovi comportamenti o elementi al progetto sono molto semplici, come esplorato più approfonditamente nella sezione [[[Sviluppi futuri e facilità implementativa]])
 
 * Liskov Sostitution Principle: La gerarchia delle classi e l'estensione di GameObject da tutte le sue sottoclassi non rompe il comportamento originale delle classi che usano quelle implementazioni
 
