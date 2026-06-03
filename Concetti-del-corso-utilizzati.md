@@ -18,6 +18,18 @@ Nel metodo setupInput di GameController utilizzate per assegnare un comportament
                 .filter(...)...
 Nel metodo getPlayerCollisions di CollisionSystem, per ottenere e operare su tutte le collisioni del giocatore
 
+### Override equals e hashCode
+    @Override
+    public boolean equals(Object obj) {
+        if(!(obj instanceof GameObject)) return false;
+        return ((GameObject) obj).id == id;
+    }
+    @Override
+    public int hashCode() {
+        return id;
+    }
+In GameObject per identificare un GameObject da un altro attraverso un id univoco per ritrovare un GameObject all'interno delle views all'interno della logica di gioco quando è necessario per esempio eliminare un nemico con salute <= 0 e ottenere la sua view
+
 ### Model View Control
 Modello architetturale rispettato su tutto il progetto, il giocatore interagisce con l'InputSystem attraverso il tick e l'interfaccia del GameController, dopodiché tutta la logica viene processata dall'applicazione anche attraverso il model, per poi aggiornare le varie Views dei GameObjects.
 
