@@ -4,6 +4,7 @@
 * **Entity**: È la classe astratta base di tutte le entità che sono presenti nel gioco. Contiene le statistiche di salute e velocità.
 * **EntityStats**: Mantiene i dati principali di ogni entità: salute massima, salute corrente e velocità.
 * **Player**: Deriva da Entity ed è la classe che gestisce i dati e i metodi riguardanti il personaggio all'interno del gioco. Fa muovere il giocatore e mantiene le sue statistiche.
+* **Inventory**: è la classe che contiene l'insieme della armi del giocatore. Presenta i metodi per prendere singole armi, tutte le armi, e inserire armi nell'inventario.
 * **Characteristics**: Mantiene i dati del giocatore riguardo le sue caratteristiche.
 * **Enemy**: Deriva da Entity ed è la classe che identifica un nemico nel gioco. Si occupa della gestione dei dati e del movimento. (Non sono state create 2 classi distinte per EnemyMelee e EnemyRanged per garantire una maggiore scalabilità: se si volessero implementare nuovi tipi di nemici sarebbe sufficiente creare un enum e distinguere il tipo di nemico nel metodo attack() piuttosto che creare una classe ad hoc per ogni nuovo tipo di nemico. Sono comunque sufficienti nemici ranged e melee. In questo caso sono distinti dalla variabile float range: range = 0 -> melee; range > 0 -> ranged)
 * **Weapon**: È la classe che rappresenta le armi che il giocatore può possedere e implementa un metodo attack() che deve permettere all'arma di attaccare.
