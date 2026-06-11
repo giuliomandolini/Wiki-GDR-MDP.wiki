@@ -14,6 +14,8 @@ Grazie alla buona estendibilità del progetto, gli sviluppi futuri sono semplici
 
 * migliorare sprites e sfondo, lavori di bilanciamento generale.
 
+* aggiungere una terza dimensione al gioco non sarebbe difficile: sarebbe sufficiente aggiungere una terza componente z alla classe dimensione, aggiustare poche righe di codice e modificare la grafica per renderla 3d
+
 # Cosa rende facile l'aggiunta
 Sono state attuate varie scelte progettuali che rendono l'aggiunta di nuovi elementi e funzionalità molto semplice.
 Per esempio, è sufficiente per:
