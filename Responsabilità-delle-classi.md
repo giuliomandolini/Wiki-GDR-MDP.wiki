@@ -16,16 +16,14 @@
 * **CollisionSystem**: Gestisce e memorizza le collisioni nella scena, in particolare tra giocatore e nemici, tra proiettili e giocatore e tra proiettili e nemici.
 * **CombatSystem**: Aggiorna nemici e proiettili per quanto riguarda il combattimento, e ogni danno inflitto deve passare attraverso questa classe.
 * **EnemySpawnSystem**: Gestisce la generazione dei nemici e il loro spostamento: nel caso in cui il giocatore si allontani troppo da un nemico, lo fa ricomparire più vicino
+* **ModelManager**: Chiama l'update su tutti i modelli in cui è necessario farlo presi da GameData
 * **GameManager**: Classe che contiene le istruzioni per il funzionamento generale del gioco. update viene chiamato direttamente da GameController e lo propaga a tutta la logica rimanente che necessita di essere aggiornata. (GameController si occupa solo di views e timer)
 * **InputManager**: Questa classe è responsabile della gestione degli input provenienti dal giocatore, come ad esempio gli input da tastiera.
 * **JsonManager**: Si occupa della deserializzazione dei dati dai file json Weapons e Enemy
 * varie classi di utilità.
 
 ## Classi relative alla gestione delle view
-* **GameObjectView**: è la classe principale da cui ereditano tutte le altre views. Non può essere istanziata direttamente.
-* **EnemyView**
-* **BulletView**
-* **PlayerView**
+* **GameObjectView**: è la classe che eredita da ImageView e contiene un tipo Generics che eredita da GameObject per garantire buona scalabilità del codice; ci sono tanti tipi di GameObject e fare una view per ogni GameObject sarebbe stato impossibile; così è garantita anche un'ottima scalabilità. (I generics sono stati già affrontati ad Algoritmi e Strutture dati e a Programmazione)
 
 ## Classi controller
 * **GameController**: Controller della scena di gioco. Contiene il timer e tutte le chiamate principali per gli aggiornamenti e la sincronizzazione delle viste con i modelli.
