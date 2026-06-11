@@ -5,6 +5,8 @@
 
 [[Responsabilità delle classi]]
 
+[[Struttura del progetto]]
+
 [[Dati e persistenza]]
 
 [[Concetti del corso utilizzati]]
