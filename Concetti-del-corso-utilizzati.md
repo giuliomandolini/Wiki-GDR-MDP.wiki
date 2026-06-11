@@ -28,7 +28,7 @@ Nel metodo getPlayerCollisions di CollisionSystem, per ottenere e operare su tut
     public int hashCode() {
         return id;
     }
-In GameObject per identificare un GameObject da un altro attraverso un id univoco per ritrovare un GameObject all'interno delle views all'interno della logica di gioco quando è necessario per esempio eliminare un nemico con salute <= 0 e ottenere la sua view
+In GameObject per identificare un GameObject da un altro attraverso un id univoco per ritrovare un GameObject all'interno delle views all'interno della logica di gioco quando è necessario per esempio eliminare un nemico con salute <= 0 e ottenere la sua view. Sono presenti override anche in Position o GameobjectView.
 
 ### Model View Control
 Modello architetturale rispettato su tutto il progetto, il giocatore interagisce con l'InputSystem attraverso il tick e l'interfaccia del GameController, dopodiché tutta la logica viene processata dall'applicazione anche attraverso il model, per poi aggiornare le varie Views dei GameObjects.
